@@ -71,6 +71,11 @@ Methods leveraging knowledge graphs to discover drug-disease relationships.
   * [Paper (Preprints.org, 2026)](https://doi.org/10.20944/preprints202610.1918.v2) | [Code](https://github.com/orevid-org/orevid) | [Benchmark](https://huggingface.co/datasets/orevid/orevid-bench) | [Website](https://orevid.org)
   * Organizations: Independent researcher
 
+* **Vitiligo Initiative: Open Evidence Engine, Knowledge Graph, and Pre-Registered Drug-Repurposing & Safety Audits**
+  * Authors: Recep Sirin
+  * [Preprint & Snapshot (Zenodo, 2026)](https://doi.org/10.5281/zenodo.25452855) | [Code](https://github.com/recepsirin/vitiligo-initiative) | [Knowledge Graph & Benchmarks](https://huggingface.co/collections/re-cep/vitiligo-initiative-open-evidence-and-bio-fm-benchmarks-6b1098b34034991e15c5d59a) | [Interactive Space](https://huggingface.co/spaces/re-cep/vitiligo-curative-discovery)
+  * Organizations: Independent researcher
+
 
 ### Rule-Based & Logic Methods
 
